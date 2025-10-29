@@ -1,0 +1,477 @@
+/* @@@@@ Large Desktop / 2K @@@@@@ */
+/* ------------------------------- */
+/* @media (min-width: 1920px) {
+      
+    } */
+
+/* @@@@@ Laptop Start @@@@@@ */
+/* ------------------------- */
+@media (min-width: 1200px) and (max-width: 1919px) {
+#main_div{
+    width: 90%; 
+    height: 80%; 
+    z-index: 5; 
+}
+/* ========= /Welcome Text design Start ========= */
+.welcome_text{
+    font-size: 32px;
+    margin-bottom: 8px;
+    z-index: 10;
+}
+/* know content  */
+.welcome_content .know_content h2{
+    font-size: 33px;
+    z-index: 11; 
+}
+.welcome_content .know_content p{
+    z-index: 12;
+    padding-bottom: 5px;
+}
+/* login content  */
+.welcome_content .login_content h2{
+    font-size: 33px;
+    z-index: 13;
+}
+.welcome_content .login_content p{
+    margin-bottom: 12px;
+}
+}
+
+/* @@@@@ Laptop End @@@@@@ */
+/* ------------------------- */
+
+/* @@@@@ Tablet Landscape Start @@@@@@ */
+/* ----------------------------------- */
+@media (min-width: 1024px) and (max-width: 1199px) {
+    #main_div{
+        width: 90%; 
+        height: 80%; 
+        z-index: 5;
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 27px;
+        margin-bottom: 8px;
+        z-index: 10;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 28px;
+        z-index: 11;
+    }
+    .welcome_content .know_content p{
+        z-index: 12;
+        font-size: 15px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 28px;
+        z-index: 13;
+    }
+    .welcome_content .login_content p{
+        z-index: 14;
+        font-size: 15px;
+    }
+}
+/* @@@@@ Tablet Landscape End @@@@@@ */
+/* ----------------------------------- */
+
+/* @@@@@ Tablet Portrait Start @@@@@@ */
+/* ----------------------------------- */
+@media (min-width: 991px) and (max-width: 1023px){
+    #main_div{
+        width: 90%; 
+        height: 80%; 
+        z-index: 5;
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 25px;
+        margin-bottom: 8px;
+        z-index: 10;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 28px;
+        z-index: 11;
+    }
+    .welcome_content .know_content p{
+        z-index: 12;
+        font-size: 15px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 28px;
+        z-index: 13;
+    }
+    .welcome_content .login_content p{
+        z-index: 14;
+        font-size: 15px;
+    }
+}
+
+/* @@@@@ Tablet Portrait End @@@@@@ */
+/* ----------------------------------- */
+
+/* @@@@@ Large Mobile Start @@@@@@ */
+/* ------------------------------- */
+@media (min-width: 767px) and (max-width: 990px){
+    #main_div{
+        height: 90%; 
+        width: 85%; 
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 30px;
+        margin-bottom: 8px;
+        z-index: 10;
+    }
+    .welcome_content{
+        gap: 10px;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 27px;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content p{
+        font-size: 16px;
+        margin-bottom: 50px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 27px;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content p{
+        font-size: 16px;
+        margin-bottom: 50px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+}
+/* @@@@@ Large Mobile End @@@@@@ */
+/* ------------------------------ */
+
+/* --Mobile Display bracking point-- */
+/* ---*********** Start Edit ***********--- */
+/* @media (min-width: 767px) and (max-width: 10000px){ */
+@media (min-width: 991px) and (max-width: 10000px){
+    /* --weclome text-- */
+    .mobile_header {
+        display: none;
+    }
+    .large_screen_header {
+        display: block;
+    }
+    /* --know content-- */
+    .mobile_know_header {
+        display: none;
+    }
+    .large_know_header {
+        display: block;
+    }
+    .mobile_know_p{
+        display: none;
+    }
+    .large_know_p{
+        display: block;
+    }
+    .mobile_login_p{
+        display: none;
+    }
+    .large_login_p{
+        display: block;
+    }
+
+}
+@media (min-width: 0px) and (max-width: 990px){
+    /* --weclome text-- */
+    .mobile_header {
+        display: block;
+    }
+    .large_screen_header {
+        display: none;
+    }
+    /* --know content-- */
+    .mobile_know_header{
+        display: block;
+        font-size: 10px;
+    }
+    .large_know_header {
+        display: none;
+    }
+    .mobile_know_p{
+        display: block;
+    }
+    .large_know_p{
+        display: none;
+    }
+    .mobile_login_p{
+        display: block;
+    }
+    .large_login_p{
+        display: none;
+    }
+}
+
+/* ---*********** End Edit ***********--- */
+
+/* @@@@@ Medium Mobile Start @@@@@@ */
+/* ------------------------------ */
+@media (min-width: 576px) and (max-width: 766px){
+    #main_div{
+        height: 90%; 
+        width: 85%; 
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 25px;
+        margin-bottom: 8px;
+        z-index: 10;
+    }
+    .welcome_content{
+        gap: 10px;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 25px;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content p{
+        font-size: 15px;
+        margin-bottom: 15px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 25px;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content p{
+        font-size: 15px;
+        margin-bottom: 15px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+}
+/* @@@@@ Medium Mobile End @@@@@@ */
+/* ------------------------------ */
+
+/* @@@@@ Medium_Small Mobile Start @@@@@@ */
+/* ------------------------------ */
+@media (min-width: 480px) and (max-width: 575px){
+    #main_div{
+        height: 90%; 
+        width: 85%; 
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 22px;
+        margin-bottom: 8px;
+        z-index: 10;
+    }
+    .welcome_content{
+        gap: 10px;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 22px;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content p{
+        font-size: 14px;
+        margin-bottom: 10px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 22px;
+        margin-bottom: 5px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content p{
+        font-size: 14px;
+        margin-bottom: 10px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+}
+/* @@@@@ Medium_Small Mobile End @@@@@@ */
+/* ------------------------------ */
+
+/* @@@@@ Small Mobile Start @@@@@@ */
+/* ------------------------------------- */
+@media (min-width: 320px) and (max-width: 479px){
+    #main_div{
+        height: 90%; 
+        width: 85%; 
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 18px;
+        margin-top: 3px;
+        margin-bottom: 3px;
+        padding: 0;
+        z-index: 10;
+    }
+    .welcome_text h1, h2{
+        margin-top: 3px;
+    }
+    .welcome_content{
+        gap: 5px;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 15px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content p{
+        font-size: 12.5px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 15px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content p{
+        font-size: 12.5px;
+        margin-bottom: 35px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content button{
+        height: 85px;
+        width: 85px;
+        font-size: 19.5px;
+    }
+    #neonBall{
+        width: 75px;
+        height: 75px;
+    }
+}
+/* @@@@@ Small Mobile End @@@@@@ */
+/* ----------------------------------- */
+
+/* @@@@@ Extra Small Mobile Start @@@@@@ */
+/* ----------------------------------- */
+@media (min-width: 0px) and (max-width: 319px){
+    #main_div{
+        height: 90%; 
+        width: 85%; 
+    }
+    /* ========= /Welcome Text design Start ========= */
+    .welcome_text{
+        font-size: 18px;
+        margin-top: 3px;
+        margin-bottom: 3px;
+        padding: 0;
+        z-index: 10;
+    }
+    .welcome_text h1, h2{
+        margin-top: 3px;
+    }
+    .welcome_content{
+        gap: 5px;
+    }
+    /* know content  */
+    .welcome_content .know_content h2{
+        font-size: 15px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content p{
+        font-size: 12.5px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: start;
+    }
+    .welcome_content .know_content button{
+        height: 75px;
+        width: 75px;
+        font-size: 19.5px;
+    }
+    /* login content  */
+    .welcome_content .login_content h2{
+        font-size: 15px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content p{
+        font-size: 12.5px;
+        margin-bottom: 0px;
+        padding: 0;
+        text-align: end;
+    }
+    .welcome_content .login_content button{
+        height: 75px;
+        width: 75px;
+        font-size: 19.5px;
+    }
+    #neonBall{
+        width: 75px;
+        height: 75px;
+    }
+}
+/* @@@@@ Extra Small Mobile End @@@@@@ */
+/* ----------------------------------- */
+

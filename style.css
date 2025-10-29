@@ -1,0 +1,443 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: url(asiq_it_world_crop.gif);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-color: #000;
+    overflow: hidden;
+}
+.neon_color{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: linear-gradient(
+    to top,
+    rgb(107, 12, 130) 0%,
+    rgba(86, 18, 141,0.5) 50%,
+    rgba(255, 0, 0, 0) 100%
+  );
+}
+#main_div{
+    width: 60%;
+    height: 65%;
+    border-radius: 10px;
+    background: radial-gradient(circle at center, #280a50, #100028);
+    background: linear-gradient(
+    to top,
+    rgb(107, 12, 130) 0%,
+    rgba(86, 18, 141,0.5) 50%,
+    rgba(255, 0, 0, 0) 100%
+    );
+    opacity: 85%;
+    filter: blur(0.5px);
+    backdrop-filter: blur(50px);
+    text-align: center;
+    position: relative;
+}
+/* ========= /Welcome Text design Start ========= */
+.welcome_text{
+    font-size: 34px;
+    font-weight: 900;
+    margin-top: 35PX;
+    margin-bottom: 35px;
+}
+.welcome_text h1, h2{
+    margin-top: 10px;
+    color: transparent;
+    background: linear-gradient(90deg, #ff004c, #ffcc00, #00ffcc, #ff004c ,#F1BC31,#7C0A02,#F9E090,#2B580C);
+    filter: drop-shadow(0 0 10px #ff004c) drop-shadow(0 0 20px #ffcc00);
+    -webkit-background-clip: text;
+    background-size: 400%;
+    animation: text_bg_glow_animition 15s linear infinite;
+}
+@keyframes text_bg_glow_animition {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 400% 50%; }
+}
+/* ========= /Welcome Text design End ========= */
+.welcome_content{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    color: #d9d9d9;
+    padding: 10px;
+}
+.commone_content_box{
+    width: 50%;
+}
+/* know content  */
+.welcome_content .know_content h2{
+    color: #FFF58A;
+    font-size: 35px;
+}
+.welcome_content .know_content p{
+    padding: 20px;
+    padding-bottom: 10px;
+    text-align: center;
+    margin-bottom: 0px;
+    color: #FFF58A;
+}
+.welcome_content .know_content button{
+    color: yellow;
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    border: none;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+/* login content  */
+.welcome_content .login_content h2{
+    color: #FFF58A;
+    font-size: 35px;
+}
+.welcome_content .login_content p{
+    padding: 20px;
+    padding-bottom: 16px;
+    text-align: center;
+    margin-bottom: 0px;
+    color: #FFF58A;
+}
+.welcome_content .login_content button{
+    height: 100px;
+    width: 100px;
+    border-radius: 100%;
+    border: none;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+button:hover{
+    scale: calc(1.04);
+}
+button:active{
+    scale: calc(1.1);
+}
+/* ================Button Style Start=============== */
+.button_style{
+    color: yellow;
+    position: relative;
+    background: linear-gradient(180deg, #fc0303, #158DFB);
+    border: none;
+    border: none;
+    border-radius: 100%;
+    cursor: pointer;
+    font-size: 18px;
+    overflow: hidden;
+}
+.button_style::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 100%;
+  padding: 10px;
+  background: linear-gradient(270deg, #ff004c, #ffcc00, #00ffcc, #ff004c);
+  background-size: 300%;
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) content-box, 
+    linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+  animation: borderFlow 10s linear infinite;
+}
+
+@keyframes borderFlow {
+  0% { background-position: 0% 50%; }
+  100% { background-position: 300% 50%; }
+}
+
+/* ================Button Style End================== */
+/* ================ NeonBall Style Start ============== */
+/* contact button */
+#neonBall {
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100px;
+    height: 100px;
+    background: radial-gradient(circle at 30% 30%, #9ae6ff, #1e90ff 50%, #083c6b 100%) !important;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 100px;
+    /* box-shadow:
+    0 0 10px #0ff,
+    0 0 20px #0ff,
+    0 0 30px #0ff,
+    0 0 40px #0ff; */
+    animation: neonBall_roted_animition 5s linear infinite;
+}
+@keyframes neonBall_roted_animition {
+    0%{
+        transform: rotate(0deg);
+    }
+    25%{
+        transform: rotate(90deg);
+    }
+    50%{
+        transform: rotate(180deg);
+    }
+    75%{
+        transform: rotate(270deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}
+/* --for background fixt-- */
+
+#neonBall::after {
+    content: "Contact";
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: yellow;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 30% 30%, #9ae6ff, #1e90ff 50%, #083c6b 100%) ;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 50%;
+}
+
+#neonBall:hover::after{
+    cursor: pointer;
+    box-shadow:
+        0 0 4px #0ff,
+        inset 0 0 20px #0ff,
+        inset 0 0 30px #0ff,
+        inset 0 0 40px #0ff;
+}
+#neonBall:active:after{
+    color: #333;
+    background: transparent !important;
+}
+/* -- for background glow moving -- */
+.glow_moving{
+    position: relative;
+    background: radial-gradient(circle at 30% 30%, #9ae6ff, #1e90ff 50%, #083c6b 100%) !important;
+}
+
+.glow_moving::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    bottom: -10px;
+    left: -10px;
+    right: -10px;
+    width: calc(100% + 20px);
+    height: calc(100% + 20px);
+    border-radius: 100%;
+    background: linear-gradient(80deg, #FF2DD1,#FDFFB8,#4DFFBE,#63C8FF,#0079FF,#00DFA2,#F6FA70,#FF0060);
+    z-index: -1;
+    background-size: 800%;
+    filter: blur(20px);
+    transition: opacity .3s ease-in-out;
+    animation: moveGlow 10s linear infinite alternate;
+}
+@keyframes moveGlow {
+    0%{
+        background-position: 0% 50%;
+
+    }
+    50%{
+        background-position: 400% 100%;
+
+    }
+    100%{
+        background-position: 0% 50%;
+
+    }
+}
+
+.glow_moving:hover {
+    scale: calc(1.2);
+    cursor: pointer;
+    box-shadow:
+        0 0 4px #0ff,
+        inset 0 0 20px #0ff,
+        inset 0 0 30px #0ff,
+        inset 0 0 40px #0ff;
+    }
+
+.glow_moving:active {
+    scale: calc(0.4);
+    color: #000;
+    background: transparent;
+}
+/* ================ NeonBall Style End ================== */
+/* -------------------------------------------- */
+/* ===== Box shadow growing Design start ======= */
+:root{
+    --color_1:#0ff;
+    --color_2:#ff00ff;
+    --color_3:#ff9900;
+    --color_4:#ff004c;
+}
+/*------- main_div_box_shadow start----- */
+.main_div_box_shadow{
+    animation: style_test_animition 4s linear infinite;
+}
+@keyframes style_test_animition {
+    0%{
+        box-shadow:
+        0 0 10px var(--color_1),
+        0 0 20px var(--color_1),
+        0 0 30px var(--color_1),
+        0 0 40px var(--color_1);
+    }
+    25%{
+        box-shadow:
+        0 0 10px var(--color_2),
+        0 0 20px var(--color_2),
+        0 0 30px var(--color_2),
+        0 0 40px var(--color_2);
+    }
+    50%{
+        box-shadow:
+        0 0 10px var(--color_3),
+        0 0 20px var(--color_3),
+        0 0 30px var(--color_3),
+        0 0 40px var(--color_3);
+    }
+    75%{
+        box-shadow:
+        0 0 10px var(--color_4),
+        0 0 20px var(--color_4),
+        0 0 30px var(--color_4),
+        0 0 40px var(--color_4);
+    }
+    100%{
+        box-shadow:
+        0 0 10px var(--color_1),
+        0 0 20px var(--color_1),
+        0 0 30px var(--color_1),
+        0 0 40px var(--color_1);
+    }
+}
+/*------- know_button_box_shadow start----- */
+.know_button_box_shadow{
+    animation: know_button_box_shadow_animition 4s linear infinite;
+}
+@keyframes know_button_box_shadow_animition {
+    0%{
+        box-shadow:
+        0 0 10px var(--color_4),
+        0 0 20px var(--color_4),
+        0 0 30px var(--color_4),
+        0 0 40px var(--color_4);
+    }
+    25%{
+        box-shadow:
+        0 0 10px var(--color_1),
+        0 0 20px var(--color_1),
+        0 0 30px var(--color_1),
+        0 0 40px var(--color_1);
+    }
+    50%{
+        box-shadow:
+        0 0 10px var(--color_2),
+        0 0 20px var(--color_2),
+        0 0 30px var(--color_2),
+        0 0 40px var(--color_2);
+    }
+    75%{
+        box-shadow:
+        0 0 10px var(--color_3),
+        0 0 20px var(--color_3),
+        0 0 30px var(--color_3),
+        0 0 40px var(--color_3);
+    }
+    100%{
+        box-shadow:
+        0 0 10px var(--color_4),
+        0 0 20px var(--color_4),
+        0 0 30px var(--color_4),
+        0 0 40px var(--color_4);
+    }
+}
+/*------- go_button_box_shadow start----- */
+.go_button_box_shadow{
+    animation: go_button_box_shadow_animition 4s linear infinite;
+}
+@keyframes go_button_box_shadow_animition {
+    0%{
+        box-shadow:
+        0 0 10px var(--color_2),
+        0 0 20px var(--color_2),
+        0 0 30px var(--color_2),
+        0 0 40px var(--color_2);
+    }
+    25%{
+        box-shadow:
+        0 0 10px var(--color_3),
+        0 0 20px var(--color_3),
+        0 0 30px var(--color_3),
+        0 0 40px var(--color_3);
+    }
+    50%{
+        box-shadow:
+        0 0 10px var(--color_4),
+        0 0 20px var(--color_4),
+        0 0 30px var(--color_4),
+        0 0 40px var(--color_4);
+    }
+    75%{
+        box-shadow:
+        0 0 10px var(--color_1),
+        0 0 20px var(--color_1),
+        0 0 30px var(--color_1),
+        0 0 40px var(--color_1);
+    }
+    100%{
+        box-shadow:
+        0 0 10px var(--color_2),
+        0 0 20px var(--color_2),
+        0 0 30px var(--color_2),
+        0 0 40px var(--color_2);
+    }
+}
+/*------- main_div_box_shadow End------ */
+
+/* -------------------------------------------- */
+/* ===== Box shadow growing Design start ======= */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====Box shadow growing Design End ======= */
+/* ------------------------------------------- */
